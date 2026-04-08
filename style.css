@@ -1134,7 +1134,7 @@ body {
   --r0: 11deg;
   --r1: -17deg;
 }
-
+/* small fix */
 .play .slider-petal3-1 { animation-delay: 11.00s; }
 .play .slider-petal3-2 { animation-delay: 11.08s; }
 .play .slider-petal3-3 { animation-delay: 11.16s; }
