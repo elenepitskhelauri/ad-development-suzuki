@@ -1,64 +1,57 @@
-# Suzuki Banner Animation Task
+# Suzuki Banner Animation
 
-Welcome to the Suzuki banner animation task! Your goal is to create an engaging banner animation using the provided resources. This task helps us evaluate your coding skills, creativity, and ability to deliver results based on clear design specifications.
+This project is a banner animation. 
 
-## Task Overview
+## 📐 Specifications
 
-This repository contains:
+- **Dimensions:** 500px × 1000px  
+- **Loop:** Continuous animation  
+- **Technologies:** HTML, CSS, JavaScript  
+- **Assets:** Provided images (stored locally)
 
-- `index.html`
-- `script.js`
-- `style.css`
-- Images needed for the banner (in the `img` folder)
+## ✨ Features
 
-Your objective is to create a banner that mirrors the animation in the provided reference video.
+- Smooth multi-step animation sequence
+- Sliding comparison effect
+- Layered elements (background, branches, leaves, UI elements)
+- Carefully timed transitions to match reference video
+- Lightweight implementation (no external libraries)
 
-### Video Reference (Final Result):
+## 🌿 Animation Details
 
-[Banner Animation Example](https://vimeo.com/1180846498)
+- Natural leaf and branch movement using CSS transforms and easing
+- Sequential scene transitions controlled via CSS and JavaScript
+- Optimized positioning for pixel-perfect alignment
+- Clean layering using z-index and absolute positioning
 
-### Requirements:
+## 📁 Project Structure
+├── index.html
+├── style.css
+├── script.js
+├── img/
+└── README.md
 
-- **Duration**: The animation duration should match the video, and loop continuously.
-- **Dimensions**: The banner should have a fixed width of 500px and a height of 1000px.
 
-### Flexibility in Approach:
+## 🚀 How to Run
 
-You are free to implement the animation using the method of your choice. Some options include:
+1. Clone or download the repository
+2. Open `index.html` in your browser
 
-- CSS-only animations
-- JavaScript animations
-- JavaScript animation libraries
+No build tools or dependencies required.
 
-However, the final goal is to keep the overall file size of the banner as small as possible. This means:
+## 🎯 Focus Areas
 
-- **Use minified versions** of any animation libraries you include.
-- **No external links** (e.g., CDN-hosted libraries). Any external libraries must be downloaded and added to the repository locally.
+- Matching animation timing and behavior
+- Clean and readable code structure
+- Performance optimization (minimal file size)
+- Attention to visual detail
 
-## Extra Points (Bonus)
+## 📌 Notes
 
-You can earn additional points for implementing the following:
+- All animations are implemented without external libraries
+- Designed to work across modern browsers
+- Code is structured for clarity and maintainability
 
-- **Tree branches and Leaves**: Finetuned branch and leaves motion so it feels more natural and believable—for example, subtler easing, layered movement, or transform origins that match how real branches pivot and leaves sway. Going beyond a basic sway to something that reads as wind or weight will stand out.
+---
 
-## Evaluation Criteria
-
-Your submission will be evaluated based on the following:
-
-1. **Functionality**: The banner should closely match the video, including the animation timing and behavior.
-2. **Code Quality**: Clean, readable, and well-structured code that follows best practices is key.
-3. **Attention to Detail**: We appreciate candidates who show attention to small details.
-4. **Commit History**: We will also evaluate how you structure your commits. Multiple well-organized commits that represent incremental progress are encouraged. A single commit at the end is less ideal.
-   - **Important**: Once you've completed the task, please make a final commit with the message `FINAL` so we know you've finished your work.
-5. **File Size**: Keep the total file size of the banner as small as possible by using minified libraries and optimizing your code. Avoid unnecessary bloat.
-
-## Submission Instructions
-
-Once you've completed the task, make a final commit with the message `FINAL` and push your changes directly to this repository.
-
-## Troubleshooting
-
-- Ensure your animation works across modern browsers (e.g., Chrome, Firefox, Microsoft Edge).
-- If you run into any issues or have questions, feel free to reach out to Sali at sali@codevelop.io.
-
-We can’t wait to see your results! Pay attention to the details, and good luck! 🐞💻🍀
+**Author:** Elene Pitskhelauri
